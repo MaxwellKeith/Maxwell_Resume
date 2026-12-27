@@ -1,0 +1,339 @@
+/* 一、全站配色。阅读页的浅色配色在下方 .doc 中。 */
+:root {
+  --bg: #f5f5f0;
+  --panel: #fff;
+  --soft: #e9eee6;
+  --wipe-color: var(--soft); /* 固定使用首页的浅绿色，切换阅读模式时不变色。 */
+  --ink: #202b27;
+  --sub: #53615b;
+  --line: #d8ded6;
+  --accent: #216553;
+  --card-shadow: #e6e9e1;
+  --button-text: white;
+  --button-hover: #174d40;
+  --mono: Consolas, "Courier New", monospace;
+}
+/* 全站共用深墨绿色夜间模式。 */
+body.dark {
+  color-scheme: dark;
+  --bg: #131d1a; --panel: #1b2925; --soft: #253b33;
+  --ink: #ecf4ee; --sub: #b7c9bf; --line: #384d44; --accent: #8addbd;
+  --card-shadow: #0c1512; --button-text: #102820; --button-hover: #a4ebd1;
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scroll-padding-top: 92px }
+body { margin: 0; color: var(--ink); background: var(--bg); font: 16px/1.85 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; overflow-wrap: anywhere }
+h1,h2,h3,p,dl,dd,figure { margin: 0 }
+h1,h2,h3 { line-height: 1.42; text-wrap: balance }
+h1 { font-size: clamp(34px,4vw,50px); letter-spacing: -.03em }
+h2 { font-size: 30px }
+h3 { font-size: 19px }
+p,small,dt { color: var(--sub) }
+strong { color: var(--ink) }
+a { color: inherit; text-decoration: none }
+a:hover,.text:hover,.links a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 5px }
+button,input,select { font: inherit; color: inherit; cursor: pointer; accent-color: var(--accent) }
+button,select,.outline { border: 1px solid var(--line); border-radius: 6px; padding: 7px 14px; background: var(--panel); font-size: 14px }
+button:hover,select:hover { border-color: var(--accent) }
+:focus-visible { outline: 3px solid #c67735; outline-offset: 4px }
+.skip { position: fixed; top: -120px; z-index: 20; background: var(--panel); padding: 12px }
+.skip:focus { top: 0 }
+.wrap { width: min(1120px, 100% - 64px); margin-inline: auto }
+.top { position: sticky; z-index: 10; top: 0; background: var(--bg); border-bottom: 1px solid var(--line) }
+.bar,.brand,nav,.heading,.contact,footer .wrap,.cap,.method,.links,.actions,.tags,.row { display: flex; align-items: center; gap: 20px }
+.bar,.heading,.contact,footer .wrap,.cap,.row { justify-content: space-between }
+.bar { min-height: 76px }
+.brand { font-weight: 750; gap: 9px; letter-spacing: .04em; white-space: nowrap; font-size: 17px }
+.brand small { font-size: 12px; font-weight: 400; letter-spacing: 0 }
+.brand:hover { text-decoration: none }
+nav { gap: 29px; font-size: 14px }
+nav a { padding-block: 6px }
+.outline { background: none; border-color: var(--ink); font-weight: 600; padding: 6px 15px }
+.outline:hover { background: var(--ink); color: var(--bg); text-decoration: none }
+footer { border-top: 1px solid var(--line); font-size: 13px; color: var(--sub); padding-block: 26px }
+.btn { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--accent); background: var(--accent); color: var(--button-text); border-radius: 6px; padding: 10px 20px; min-height: 46px; line-height: 1.5; font-size: 14px; font-weight: 600 }
+.btn:hover { background: var(--button-hover); color: var(--button-text); text-decoration: none }
+.code,i,.cap { font: 12px/1.6 var(--mono); letter-spacing: .09em; color: var(--accent) }
+.code { margin-bottom: 14px }
+.links,.actions,.tags { flex-wrap: wrap }
+.links { gap: 26px; margin-top: 25px }
+.links,.text { font-size: 14px; font-weight: 650; color: var(--accent) }
+.actions { margin-top: 24px; gap: 12px }
+.block { padding-block: 70px; border-top: 1px solid var(--line) }
+.heading { margin-bottom: 32px; align-items: end }
+.heading .code { margin-bottom: 9px }
+.grid,.profile,.feature,.hero { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px }
+
+/* 二、首页首屏。左列标题，右列简历卡。 */
+#home { padding-block: 70px 50px }
+.hero { grid-template-columns: 1.35fr 1fr; gap: 72px; align-items: center }
+.intro > p:not(.code) { font-size: 15px; line-height: 2 }
+.intro .role { color: var(--ink); font-weight: 600; display: flex; align-items: center; gap: 12px }
+.role::before { content: ""; background: var(--accent); width: 26px; height: 2px }
+.intro h1 { margin: 16px 0 19px; line-height: 1.42 }
+em { color: var(--accent); font-style: normal }
+#resume { background: var(--panel); padding: 27px 31px 22px; border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 7px 0 var(--card-shadow) }
+.cap { border-bottom: 1px solid var(--line); padding-bottom: 15px }
+.cap span:first-child { color: var(--sub) }
+.identity { position: relative; margin: 19px 0 20px }
+.identity h2 { letter-spacing: .09em }
+.identity p { font-size: 13px; padding-top: 3px }
+.identity img { position: absolute; right: -3px; top: -4px; width: min(42%,138px) }
+dl { display: grid; gap: 13px; margin-bottom: 23px }
+dl > div { display: grid; grid-template-columns: 70px 1fr; font-size: 14px; line-height: 1.7 }
+#resume .btn { width: 100% }
+.download { display: block; text-align: center; font-size: 12px; color: var(--sub); margin-top: 12px }
+.method { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 56px; gap: 34px; font-size: 13px; color: var(--sub) }
+.method span:first-child { margin-right: auto }
+.method i { margin-right: 9px }
+
+/* 三、自我介绍、作品列表和实习页 */
+.profile { grid-template-columns: 1.2fr 1fr; gap: 74px }
+.profile p { font-size: 15px; margin: 0 0 16px; line-height: 2 }
+.skills > div { display: flex; gap: 24px; padding-bottom: 18px }
+/* 两位编号保持在同一行，长描述只在右侧文字栏内折行。 */
+.skills > div > i { flex: none; white-space: nowrap }
+.skills > div > div { min-width: 0 }
+.skills > div + div { border-top: 1px solid var(--line); padding-top: 18px }
+.skills h3 { font-size: 16px; margin-bottom: 5px }
+.skills p,.feature p:not(.code),.card p,.group p { font-size: 14px; margin: 0 }
+.feature { margin-top: 38px; background: var(--soft); padding: 36px 40px; border: 1px solid var(--line); border-radius: 8px; align-items: center; grid-template-columns: 1fr 1.3fr; gap: 46px }
+.feature h3 { font-size: 23px; margin: 8px 0 }
+.feature .text { display: inline-block; margin-top: 12px }
+#projects { background: var(--panel) }
+.card,.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 26px 28px; min-width: 0 }
+.card { display: flex; flex-direction: column; align-items: flex-start; transition: border-color .2s }
+#projects .card { background: var(--bg) }
+.card:hover { border-color: #89ac9e }
+.card h3,.group h3 { margin-bottom: 9px }
+.card p { flex: 1; line-height: 1.95 }
+.tags { gap: 7px; margin-top: 20px }
+.tags span { font-size: 12px; background: var(--soft); color: var(--sub); padding: 2px 9px; border-radius: 4px }
+.card .links { margin-top: 16px; font-size: 13px; gap: 16px }
+/* 首页每个作品独占一行。实习页等其他区域继续使用原有的多栏布局。 */
+#projects .grid { grid-template-columns: minmax(0,1fr); gap: 38px }
+#projects .group .card { margin-top: 16px }
+#projects .card p + p { margin-top: 8px }
+#projects .card .links { gap: 8px 22px }
+.contact p:not(.code) { margin-top: 12px; font-size: 15px }
+.contacts { display: grid; gap: 12px; font: 15px/1.6 var(--mono) }
+.contacts i { display: inline-block; width: 74px; color: var(--sub) }
+.cover { padding: 68px 0 }
+.cover h1 { margin: 16px 0 }
+.cover p:not(.code) { max-width: 720px }
+.trio { grid-template-columns: repeat(3,minmax(0,1fr)) }
+.note { border-left: 3px solid var(--accent); background: var(--soft); padding: 13px 18px; font-size: 14px; color: var(--sub); margin: 20px 0 }
+
+/* 四、简历与文章页。浅色模式使用暖色纸张。 */
+.doc { --bg: #faf9f5; --ink: #262320; --panel: #fffdf9; --sub: #57534f; --line: #ded8cd; --soft: #f0ebe2; --accent: #a44f34 }
+.doc .bar,.doc footer .wrap { max-width: 980px }
+.doc .brand b { color: var(--accent); margin-left: -8px }
+/* 开关固定在吸顶栏右侧，位置不随导航链接数量改变。 */
+#theme {
+  position: absolute; top: 50%; right: max(24px,env(safe-area-inset-right)); transform: translateY(-50%);
+  display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%;
+}
+#theme:hover { color: var(--accent); background: var(--soft) }
+#theme svg {
+  grid-area: 1 / 1; width: 20px; height: 20px; fill: none; stroke: currentColor;
+  stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+body:not(.dark) #theme .sun { opacity: 0; transform: rotate(-35deg) scale(.7) }
+.dark #theme .moon { opacity: 0; transform: rotate(35deg) scale(.7) }
+.dark .brand img { filter: brightness(1.45) }
+@media (max-width: 1300px) {
+  .bar { padding-right: 56px }
+}
+
+/* 仅手动切换阅读模式时过渡，首次打开和站内跳转直接使用目标配色。 */
+@media screen and (prefers-reduced-motion: no-preference) {
+  /* 继承正文颜色的导航和标题直接跟随父元素，避免嵌套的颜色过渡产生延迟。 */
+  .theme-changing :where(header, footer, section, article, aside, .skills > div, .method, .cap, .outline, table, td, th, h2, .end),
+  .theme-changing .role::before {
+    transition: background-color .36s ease-in-out, border-color .36s ease-in-out, box-shadow .36s ease-in-out;
+  }
+  .theme-changing,
+  .theme-changing :where(.btn, .paper a, .code, .cap span, .tags span, b, strong, p, small, ul, figcaption, .note, .movie-head, summary, dt, dd, em, i, #theme, #filters button[aria-pressed=true]) {
+    transition: background-color .36s ease-in-out, color .36s ease-in-out, border-color .36s ease-in-out;
+  }
+  .theme-changing #theme svg { transition: opacity .3s ease, transform .36s ease-in-out }
+  .theme-changing .brand img { transition: filter .36s ease-in-out }
+}
+.paper { margin: 48px auto 76px; width: min(800px,100% - 48px) }
+.paper h1,.paper h2 { font-family: "Songti SC",STSong,SimSun,Georgia,serif; letter-spacing: .01em }
+.paper h1 { font-size: clamp(30px,4vw,42px); margin-bottom: 16px }
+.paper h2 { font-size: 23px; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 36px 0 13px }
+.paper h3 { margin: 21px 0 7px; font-size: 17px }
+.paper p,.paper ul { margin: 12px 0 }
+.paper ul { padding-left: 21px; color: var(--sub) }
+.paper li + li { margin-top: 6px }
+.paper a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 4px }
+.paper .actions { margin: 0 0 26px; font-size: 14px }
+.paper .lead { font-size: 18px; color: var(--ink) }
+.paper .row { align-items: baseline; gap: 7px 20px; flex-wrap: wrap }
+.row small { font: 14px/1.6 var(--mono) }
+.paper .end { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 45px; font-size: 14px }
+iframe { display: block; width: 100%; border: none; border-radius: 10px; background: #0d1820; margin: 20px 0 12px }
+.lab_report .project-video strong { font-size: clamp(24px, 8vw, 84px) }
+.scroll { overflow: auto; margin: 18px 0 }
+table { border-collapse: collapse; width: 100%; background: var(--panel); font-size: 14px }
+td,th { padding: 10px 13px; text-align: left; border: 1px solid var(--line) }
+th { background: var(--soft); font-weight: 600 }
+#filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 }
+#filters button[aria-pressed=true] { background: var(--ink); color: var(--bg) }
+.games h2 { font-size: 20px; margin-top: 24px; border-width: 1px }
+
+/* 完整简历中的游戏清单。整行均可点击，键盘可用回车或空格展开。 */
+.game-list summary {
+  display: flex; align-items: center; gap: 10px; list-style: none; cursor: pointer;
+  padding: 10px 0; color: var(--accent); font-weight: 600; border-bottom: 1px solid var(--line);
+}
+.game-list summary::-webkit-details-marker { display: none }
+.game-list summary::before {
+  content: "+"; display: grid; place-items: center; width: 21px; height: 21px;
+  border: 1px solid currentColor; border-radius: 50%; font: 18px/1 Arial, sans-serif;
+}
+.game-list summary::after { content: "展开 ↓"; margin-left: auto; font-size: 14px }
+.game-list[open] summary::before { content: "−" }
+.game-list[open] summary::after { content: "收起 ↑" }
+.game-list summary:hover { border-color: var(--accent) }
+.game-list dl { grid-template-columns: 110px minmax(0,1fr); gap: 15px 18px; margin: 18px 0 0; font-size: 15px }
+.game-list dt { color: var(--ink); font-weight: 600 }
+.game-list dd { color: var(--sub) }
+@media screen and (max-width: 575px) {
+  .game-list dl { grid-template-columns: 1fr; gap: 3px }
+  .game-list dd + dt { margin-top: 12px }
+}
+
+.paper figure { margin-block: 24px }
+figcaption { font-size: 13px; color: var(--sub); text-align: center }
+figure img { width: 100%; border-radius: 8px }
+
+/* 项目页共用的 B 站实机演示。 */
+.paper .project-video { margin-top: 16px }
+.project-video .movie-head,.project-video figcaption {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  color: var(--sub); letter-spacing: .08em; text-align: left;
+}
+.project-video .movie-head { margin-bottom: 12px; font-size: 13px }
+.project-video .movie-head span { font: 11px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .16em }
+.project-video figcaption { margin-top: 10px }
+.project-video .screen { position: relative; aspect-ratio: 16/9; overflow: hidden; border-radius: 10px; background: #101013 }
+.project-video .poster,.project-video iframe,.project-video img {
+  position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0;
+}
+.project-video .poster { display: grid; place-items: center; background: radial-gradient(ellipse,#22232b,#0b0b0d) }
+.project-video .poster[hidden] { display: none }
+.project-video .poster:focus-visible { outline-offset: -4px }
+.project-video strong { color: #ffffff26; font-size: clamp(36px,10vw,106px); letter-spacing: .04em }
+.project-video img { object-fit: cover; opacity: 0; transition: opacity .38s }
+.project-video img.ready { opacity: .82 }
+.project-video .play {
+  position: absolute; display: grid; place-items: center; width: clamp(52px,7vw,84px);
+  aspect-ratio: 1; border: 1px solid #ffffffb3; border-radius: 50%; background: #09090b99;
+  backdrop-filter: blur(10px); transition: transform .4s;
+}
+.project-video .play::before { content: ""; background: white; width: 28%; height: 32%; margin-left: 6%; clip-path: polygon(0 0,100% 50%,0 100%) }
+.project-video .poster:hover .play { transform: scale(1.1) }
+@media (max-width: 575px) {
+  .project-video .movie-head span { font-size: 10px; letter-spacing: .09em }
+  .project-video figcaption span + span { display: none }
+}
+@media print { .project-video .screen { display: none } }
+
+/* 五、小屏幕布局 */
+@media (max-width: 960px) {
+  .hero { grid-template-columns: 1.12fr 1fr; gap: 30px }
+  .intro h1 { font-size: 4.1vw }
+  .intro br:not(h1 br) { display: none }
+  nav { gap: 17px }
+  #resume { padding: 23px }
+  .profile,.feature { gap: 30px }
+  .identity img { width: 35% }
+  .trio { grid-template-columns: 1fr }
+  .brand small { display: none }
+}
+@media (max-width: 750px) {
+  .wrap,.paper { width: calc(100% - 40px) }
+  .bar { min-height: 65px }
+  .hero,.profile,.feature,.grid { grid-template-columns: minmax(0,1fr) }
+  .intro h1 { font-size: clamp(29px,8.7vw,42px); margin-block: 14px }
+  #home,.cover { padding-block: 38px }
+  .intro > p:not(.code) { font-size: 14px }
+  .intro .links { margin-top: 16px }
+  .method { justify-content: space-between; font-size: 11px; gap: 6px; margin-top: 34px }
+  .method span:first-child { display: none }
+  .method i { margin-right: 4px; font-size: 10px }
+  .block { padding-block: 48px }
+  .heading,.contact { flex-direction: column; align-items: flex-start; gap: 10px }
+  .contact { gap: 24px }
+  h2 { font-size: 26px }
+  .card,.panel,.feature { padding: 21px; gap: 0 }
+  .feature { gap: 18px; margin-top: 18px }
+  .paper { margin-block: 32px 50px }
+  .paper h2 { font-size: 21px }
+  .paper h3.row { display: grid }
+  .paper .row small { font-size: 13px }
+  td,th { padding: 8px; min-width: 78px }
+}
+@media (max-width: 575px) {
+  html { scroll-padding-top: 112px }
+  .bar { padding: 10px 0; flex-wrap: wrap; gap: 6px }
+  .bar .brand { min-height: 40px }
+  .brand small { display: inline }
+  .brand img { width: 24px; height: 24px }
+  nav { width: 100%; font-size: 13px; gap: 5px; justify-content: space-between }
+  nav a,.outline { padding-block: 3px }
+  .outline { font-size: 13px; padding-inline: 9px }
+  #theme { top: 10px; right: max(20px,env(safe-area-inset-right)); transform: none }
+  dl > div { grid-template-columns: 48px 1fr; font-size: 13px }
+  #resume { padding: 20px }
+  .intro .code { font-size: 11px }
+  .identity img { width: min(36%,115px) }
+  .contacts { font-size: 14px }
+  .actions { gap: 9px }
+}
+@media (max-width: 365px) {
+  .identity img { width: 27% }
+  .method i { display: block }
+  nav,.outline { font-size: 12px }
+  .links { gap: 14px }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  * { transition: none !important }
+}
+/* 六、打印网页版简历。原 PDF 由下载链接单独提供。 */
+@media print {
+  @page { size: A4; margin: 13mm }
+  .top,footer,.skip,.paper .actions,.paper .end,#filters,iframe { display: none }
+  .game-list:not([open]),.game-list summary { display: none }
+  .game-list dl { font-size: inherit; margin-top: 2mm; row-gap: 1mm }
+  .doc,.doc.dark { --bg: white; --ink: #111; --sub: #222; --accent: #444; color-scheme: light }
+  .paper { margin: 0; width: 100%; font-size: 10pt; line-height: 1.55 }
+  .paper h1 { font-size: 22pt; margin: 0 }
+  .paper h2 { font-size: 13pt; margin: 3mm 0 1mm; padding-bottom: 1mm; border-width: 1px }
+  .paper h3,.paper .lead { font-size: 10.5pt; margin: 2mm 0 1mm }
+  .paper p,.paper ul { margin-block: 1mm }
+  .paper li + li { margin-top: 1mm }
+  .paper a { color: #222; text-decoration: none }
+  h1,h2,h3 { break-after: avoid }
+  p,li { break-inside: avoid }
+}
+
+/* SPA 切换时正文区本身不产生额外的边距或滚动条。 */
+body > [data-page] { display: contents }
+body > template[data-page] { display: none }
+main[tabindex="-1"]:focus { outline: none }
+
+/* 跨页遮罩沿用“关于我”下方实习卡片的浅绿色。升起和落下各用 0.7 秒。 */
+.wipe { display: none }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .wipe {
+    display: block; position: fixed; inset: 0; z-index: 45; pointer-events: none;
+    background: var(--wipe-color); transform: translateY(100%);
+    transition: transform .7s cubic-bezier(.76,0,.24,1);
+  }
+  .wipe.active { pointer-events: auto }
+  .wipe.raised { transform: translateY(0) }
+}

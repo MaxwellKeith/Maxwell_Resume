@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 修改浏览器标签名和搜索摘要。正文在下方的 main 中，按 Ctrl+F 搜索「修改」即可定位。 -->
+  <title>游戏策划作品集 · 李思霖</title>
+  <meta name="description" content="李思霖的个人简历与项目作品。南洋理工大学通信工程硕士在读，参与过横版动作与飞船防御游戏的策划和开发。">
+  <link rel="icon" href="assets/ship.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="home index">
+  <!-- 单页网站，搜索“页面开始”找到要修改的页面。
+       站内链接格式为 #/页面名 或 #/页面名/段落名。
+       首屏直接显示。其余页面使用 template 保存，仅在切换时放入正文区。
+       顶部的 data-title 和 data-description 控制各页面的标签标题和摘要。 -->
+
+  <!-- 页面开始　游戏策划作品集　#/home -->
+  <div data-page="home" data-style="home index"
+       data-title="游戏策划作品集 · 李思霖" data-description="李思霖的个人简历与项目作品。南洋理工大学通信工程硕士在读，参与过横版动作与飞船防御游戏的策划和开发。">
+    <a class="skip" href="#/home/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<small> / 游戏策划</small></a>
+        <nav aria-label="主导航">
+          <a class="outline" href="#/resume">简历 ↗</a>
+          <a href="#/home/about">关于我</a>
+          <a href="#/home/projects">项目作品</a>
+          <a href="#/internship">实习经历</a>
+          <a href="#/home/contact">联系</a>
+        </nav>
+      </div>
+      <!-- 全站共用这一个主题开关，切页时由 site.js 放到当前页的右上角。 -->
+      <button type="button" id="theme" aria-label="切换到深色模式" title="切换到深色模式">
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M20.6 14.1A9 9 0 0 1 9.9 3.4a9 9 0 1 0 10.7 10.7Z"/>
+        </svg>
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+      </button>
+    </header>
+
+    <main id="main">
+      <!-- 修改首屏。每个 br 表示强制换行，em 中的文字为绿色。 -->
+      <section id="home" class="wrap">
+        <div class="hero">
+          <div class="intro">
+            <p class="code">PORTFOLIO / 2028 CAMPUS RECRUITMENT</p>
+            <p class="role">李思霖 · 游戏策划</p>
+            <h1>把玩法写成规则，<br>把规则做成原型，<br><em>再交给玩家试试。</em></h1>
+            <p>电子科技大学信息工程 · 26届本科生<br>现于南洋理工大学通信工程硕士在读，预计 2028 年毕业。<br>关注游戏设计、喜欢探索游戏设计的更多可能性。</p>
+            <div class="links"><a href="#/home/projects">浏览项目作品 ↓</a><a href="#/internship">实习与成长↗</a></div>
+          </div>
+          <!-- 修改简历摘要。完整简历在 #/resume，下载文件在 assets/resume.pdf。 -->
+          <aside id="resume" aria-label="个人简历摘要">
+            <div class="cap"><span>RESUME / 简历</span><span>2028 届</span></div>
+            <div class="identity">
+              <h2>李思霖</h2>
+              <p>求职方向 · 游戏策划</p>
+              <img src="assets/orbit.svg" alt="" width="138" height="80">
+            </div>
+            <dl>
+              <div><dt>教育</dt><dd>南洋理工大学 · 通信工程硕士在读<br>电子科技大学 · 信息工程本科</dd></div>
+              <div><dt>实习</dt><dd>《烽火与炊烟》游戏测试<br>2026.05 — 2026.08</dd></div>
+              <div><dt>工具</dt><dd>Unity / Unreal Engine<br>C / C# / C++</dd></div>
+            </dl>
+            <a class="btn" href="#/resume">查看完整简历↗</a>
+            <a class="download" href="assets/resume.pdf" download="李思霖的简历.pdf">↓　下载简历 · PDF</a>
+          </aside>
+        </div>
+        <div class="method"><span>我的工作思路</span>
+          <span><i>01</i>明确玩法目标</span><span><i>02</i>实现核心操作</span><span><i>03</i>试玩与调优</span>
+        </div>
+      </section>
+
+      <!-- 修改自我介绍、能力与实习摘要。请保留 id="about"，供导航跳转。 -->
+      <section id="about" class="block">
+        <div class="wrap">
+          <div class="heading"><div><p class="code">01 / ABOUT</p><h2>关于我</h2></div><small>玩法策划 × 程序开发 × 游戏测试</small></div>
+          <div class="profile">
+            <div>
+              <p>我是李思霖。本科在电子科技大学读信息工程，现在在南洋理工大学学习通信工程。做游戏时，我最喜欢琢磨一个具体的问题，<strong>玩家按下按键的那一刻，角色应该怎么回应？</strong></p>
+              <p>做《归墟起源》时，我把连招、闪避和 BOSS 技能写进策划文档。</p>
+              <p>在一次 48 小时的 GameJam 里，我带着 4 人团队完成了 <strong>Earth Defense</strong>。这款飞船防御游戏获得了 2023 AI 游戏巡回季 GameJam 成都站一等奖。</p>
+              <a class="text" href="#/sts2">查看我的游戏经历 ↗</a>
+            </div>
+            <div class="skills">
+              <div><i>01</i><div><h3>玩法与叙事设计</h3><p>搭建世界观，撰写主支线文案，为战斗规则和关卡流程编写策划文档。</p></div></div>
+              <div><i>02</i><div><h3>Demo开发与调试</h3><p>使用 Unity 和 Unreal Engine，熟悉 C、C#、C++，实现过角色运动、护盾防御和随机生成逻辑。</p></div></div>
+              <div><i>03</i><div><h3>团队协作与管理</h3><p>曾任电子科技大学模玩协会社长，负责团队组建与扩充。在 GameJam 中统筹分工和开发排期。</p></div></div>
+            </div>
+          </div>
+          <article class="feature">
+            <div><p class="code">EXPERIENCE / 2026.05 — 2026.08</p><h3>《烽火与炊烟》</h3><p>成都烽炊网络游戏有限责任公司 · 游戏测试</p></div>
+            <div><p>参与卡牌和战斗系统测试，设计、执行测试用例，跟踪缺陷并回归验证。协助策划配置游戏数值，提出设计反馈。</p>
+              <a class="text" href="#/internship">实习经历　↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 修改项目列表。每个项目独立成组，介绍、标签和相关链接放在同一张通栏卡片中。 -->
+      <section id="projects" class="block">
+        <div class="wrap">
+          <div class="heading"><div><p class="code">02 / SELECTED WORK</p><h2>项目作品</h2></div><small>游戏项目、实机视频与设计分析</small></div>
+          <div class="grid">
+            <!-- 修改项目卡片。新增项目时复制完整的 article，保留标题和卡片。 -->
+            <article class="group">
+              <h3>归墟起源（Unity）</h3>
+              <p>系统策划、文案策划</p>
+              <div class="card">
+                <span class="code">GAME DESIGN</span>
+                <p>我负责搭建世界观、撰写剧情，设计战斗和关卡规则，也与程序、美术一起调试连招、闪避、怪物 AI 和关卡难度。</p>
+                <div class="tags"><span>战斗设计</span><span>关卡设计</span><span>场景叙事</span></div>
+                <div class="links">
+                  <a href="#/xiujiao">查看项目 ↗</a>
+                  <a href="#/xiujiao/video">作品视频 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 修改 Earth Defense 项目卡片。下方两个链接分别进入项目介绍和作品视频。 -->
+            <article class="group">
+              <h3>Earth Defense（Unity）</h3>
+              <p>系统策划、主程序员 — 荣获2023 AI 游戏巡回季 GameJam 成都站一等奖</p>
+              <div class="card">
+                <span class="code">GAME JAM</span>
+                <p>4 人团队，48 小时。我担任主策划和核心开发，统筹排期，实现陨石运动与飞船护盾，完成可试玩 Demo。</p>
+                <div class="tags"><span>Unity 2D</span><span>团队协作</span><span>一等奖</span><span>难度曲线</span><span>随机生成</span></div>
+                <div class="links">
+                  <a href="#/lab_report">查看项目 ↗</a>
+                  <a href="#/lab_report/video">作品视频 ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 修改联系方式。请同时改 href 内的值、可见文字、#/resume 和 PDF。 -->
+      <section id="contact" class="block">
+        <div class="wrap contact">
+          <div><p class="code">03 / CONTACT</p><h2>期待和你一起做游戏。</h2><p>欢迎交流关卡策划、战斗策划与实习机会。</p></div>
+          <div class="contacts">
+            <a href="mailto:2922492957@qq.com"><i>EMAIL</i>2922492957@qq.com ↗</a>
+            <a href="tel:+8615882355077"><i>PHONE</i>158 8235 5077 ↗</a>
+            <a href="#/resume"><i>RESUME</i>查看完整简历 ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/home">回到顶部 ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 页面开始　个人简历　#/resume -->
+  <template data-page="resume" data-style="doc resume"
+       data-title="个人简历 · 李思霖" data-description="李思霖的教育背景、游戏测试实习、项目作品、获奖记录和专业技能，可下载原始 PDF 或打印网页版。">
+    <a class="skip" href="#/resume/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<b>.</b></a>
+        <nav aria-label="主导航">
+          <a href="#/home">← 首页</a>
+          <a href="#/home/projects">项目作品</a>
+          <a href="#/internship">实习经历</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="paper">
+      <!-- 修改下载文件时，建议沿用 assets/resume.pdf 这个文件名。打印使用当前页面的文字。 -->
+      <div class="actions">
+        <button id="print">打印 / 保存 PDF</button>
+        <a href="assets/resume.pdf" download="李思霖的简历.pdf">下载原版简历 · PDF ↓</a>
+      </div>
+      <!-- 修改个人资料。联系方式还出现在 #/home 页尾及 PDF 中。 -->
+      <h1>李思霖</h1>
+      <p class="lead">游戏策划　·　2028 届</p>
+      <p>男　·　23 岁　·　<a href="tel:+8615882355077">158 8235 5077</a>　·　<a href="mailto:2922492957@qq.com">2922492957@qq.com</a></p>
+
+      <!-- 修改教育背景。row 中左边是学校和专业，右边是起止时间。 -->
+      <h2>教育背景</h2>
+      <h3 class="row"><span>南洋理工大学 · 通信工程 · 硕士在读</span><small>2026.08 — 2028.01（预计）</small></h3>
+      <p>主修课程包括 5G 通信、网络安全与区块链技术、数字通信系统、计算机网络。</p>
+      <h3 class="row"><span>电子科技大学 · 信息工程 · 本科</span><small>2022.09 — 2026.06</small></h3>
+      <p>主修线性代数与空间解析几何、通信原理、数字信号处理、高级语言程序设计、数据结构、嵌入式系统设计、电磁场与波、数字逻辑设计及应用、光电图像处理、微波技术等。</p>
+
+      <!-- 修改实习。详情页单独保存在 #/internship。 -->
+      <h2>实习经历</h2>
+      <h3 class="row"><span>成都烽炊网络游戏有限责任公司 · 游戏测试</span><small>2026.05 — 2026.08</small></h3>
+      <ul>
+        <li>参与在研项目<a href="#/internship">《烽火与炊烟》</a>的卡牌和战斗系统测试，设计并执行测试用例。</li>
+        <li>记录缺陷并提交至管理平台，跟踪修复进度，对已修复的问题进行回归测试。</li>
+        <li>使用 AI 辅助设计测试用例，协助策划完成游戏数值配置，提出设计反馈。</li>
+      </ul>
+
+      <!-- 修改项目。每个项目由一个 h3 标题和一个 p 段落组成。 -->
+      <h2>项目经验</h2>
+      <h3><a href="#/xiujiao">归墟起源</a> · 系统策划、文案策划</h3>
+      <p>为像素横版动作游戏搭建世界观，编写主线剧情、支线对话与场景叙事。设计战斗和关卡框架，编写连招、闪避、BOSS 技能等规则文档。与程序、美术共同调试关卡数值、怪物 AI 与战斗手感。</p>
+      <h3><a href="#/lab_report">Earth Defense</a> · 主策划、核心开发</h3>
+      <p>带领 4 人团队参加 48 小时 GameJam，统筹分工与排期，从玩法原型推进到可试玩版本。实现不规则陨石运动、飞船护盾与随机生成逻辑，调节生成节奏与生存难度。项目获成都站一等奖。</p>
+
+      <!-- 修改技能和获奖情况。新增条目时复制一整行 li。 -->
+      <h2>技能与校园经历</h2>
+      <ul>
+        <li><strong>编程与引擎</strong>　熟练使用 C、C#、C++，熟悉 Unity 和 Unreal Engine 开发。</li>
+        <li><strong>团队管理</strong>　曾任电子科技大学模玩协会社长，具备团队组建、扩充与项目协调经验。</li>
+        <li><strong>英语能力</strong>　通过大学英语四、六级，能流利地用英语交流、阅读英文技术资料，毕业论文以英文撰写。</li>
+      </ul>
+      <h2>荣誉奖项</h2>
+      <ul>
+        <li>2023 AI 游戏巡回季 GameJam 成都站一等奖 · Earth Defense</li>
+        <li>2023 CiGA Game Jam 优秀奖</li>
+      </ul>
+      <!-- 修改游戏经历摘要。下方折叠清单自动读取 #/sts2 的分类和游戏内容，只需在那一处维护。 -->
+      <h2>游戏经历</h2>
+      <p>《明日方舟》开服玩家，《终末地》开服玩家，地图和蚀刻章全收集，《只狼》《黑暗之魂3》全成就，FGO登录2500日，《三角洲行动》1100 小时，APEX1000 小时、大师段位。</p>
+      <details class="game-list">
+        <summary>完整游戏清单</summary>
+        <dl></dl>
+      </details>
+      <div class="end"><a href="#/home/projects">← 全部作品</a><a href="#/internship">查看实习经历 →</a></div>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/contact">联系我 ↗</a>
+      </div>
+    </footer>
+  </template>
+
+  <!-- 页面开始　实习经历　#/internship -->
+  <template data-page="internship" data-style="work internship"
+       data-title="实习经历 · 李思霖" data-description="李思霖在成都烽炊网络游戏有限责任公司参与《烽火与炊烟》卡牌与战斗系统测试的实习经历。">
+    <a class="skip" href="#/internship/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<small> / 游戏策划</small></a>
+        <nav aria-label="主导航">
+          <a href="#/home">← 首页</a>
+          <a href="#/home/projects">项目作品</a>
+        
+          <a class="outline" href="#/resume">简历 ↗</a>
+        
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 修改实习项目、公司、时间和职位。 -->
+      <section class="wrap cover">
+        <p class="code">INTERNSHIP / 2026.05 — 2026.08</p>
+        <p>成都烽炊网络游戏有限责任公司</p>
+        <h1>《烽火与炊烟》<br><em>游戏测试实习</em></h1>
+        <p>我参与了卡牌与战斗系统的测试，负责设计和执行测试用例、跟进缺陷修复，也协助策划完成数值配置。从写玩法到测玩法，我开始更多地关注规则在特殊条件下如何生效。</p>
+        <div class="actions"><a class="btn" href="#/resume">查看完整简历 ↗</a></div>
+      </section>
+
+      <!-- 修改职责，各张卡片可独立增减。 -->
+      <section class="block">
+        <div class="wrap">
+          <div class="heading"><div><p class="code">01 / RESPONSIBILITIES</p><h2>我负责的工作</h2></div></div>
+          <div class="grid trio">
+            <article class="card"><i>01</i><h3>设计与执行用例</h3><p>围绕卡牌和战斗系统，将设计规则拆成测试条件、操作步骤和预期结果，在实际版本中逐项检查。</p></article>
+            <article class="card"><i>02</i><h3>记录缺陷与回归测试</h3><p>把发现的问题提交到缺陷管理平台，跟踪处理状态。修复后重新执行相关用例，确认原问题是否解决。</p></article>
+            <article class="card"><i>03</i><h3>数值配置与反馈</h3><p>协助策划完成游戏数值配置，结合测试时遇到的情况，对规则表现和玩家体验提出反馈。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 修改实习体会。下方举例使用虚构场景。 -->
+      <section class="block">
+        <div class="wrap">
+          <div class="heading"><div><p class="code">02 / REFLECTION</p><h2>把一次异常说清楚</h2></div></div>
+          <div class="grid">
+            <article class="card"><h3>先判断规则是否生效</h3><p>以一张虚构的护盾牌为例。受到 10 点伤害后还剩多少生命，取决于受击前的护盾值。分别带着 9、10、11 点护盾受击，就能检查击穿、恰好抵消、仍有剩余三种情况。</p></article>
+            <article class="card"><h3>再讨论体验是否清晰</h3><p>即使生命值完全正确，玩家也可能没看懂护盾何时被击破。测试时可以把数值结果和表现反馈分开记录，前者用来验证逻辑，后者交给团队讨论怎样让玩家看清变化。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="heading"><div><p class="code">03 / WORKFLOW</p><h2>AI 辅助用例设计示例</h2></div></div>
+          <div class="skills">
+            <div><i>01</i><div><h3>写出要验证的规则</h3><p>先明确输入和预期变化。例如，护盾能否跨回合保留，会影响下一回合的预期生命值。</p></div></div>
+            <div><i>02</i><div><h3>补充测试组合</h3><p>使用 AI 辅助设计用例，列出零值、临界值、重复触发等候选场景，再按规则筛选有效组合。</p></div></div>
+            <div><i>03</i><div><h3>在版本里验证</h3><p>实际执行用例，核对表现与设计预期，记录复现条件和结果，跟进修复。</p></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/contact">联系我 ↗</a>
+      </div>
+    </footer>
+  </template>
+
+  <!-- 页面开始　归墟起源　#/xiujiao -->
+  <template data-page="xiujiao" data-style="doc xiujiao"
+       data-title="归墟起源 · 李思霖" data-description="像素横版动作游戏《归墟起源》的系统、文案与关卡设计，含作品视频入口。">
+    <a class="skip" href="#/xiujiao/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<b>.</b></a>
+        <nav aria-label="主导航">
+          <a href="#/home">← 首页</a>
+          <a href="#/home/projects">项目作品</a>
+          <a href="#/internship">实习经历</a>
+          <a class="outline" href="#/resume">简历 ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="paper">
+      <!-- 修改项目简介、职责和视频。 -->
+      <p class="code">GAME DESIGN / 玩法与文案</p>
+      <h1>归墟起源</h1>
+      <p class="lead">像素横版动作游戏 · 系统策划、文案策划</p>
+      <p>我同时负责故事和战斗。设计一段关卡时，要考虑玩家在这里知道了什么，接下来会遇到什么敌人，又有哪些手段应对。这个项目采用偏线性的关卡结构，故事和动作可以沿着同一条路线展开。</p>
+      <h2>一、世界观与场景叙事</h2>
+      <p>我搭建了游戏的世界观，撰写主线剧情、支线对话和场景叙事文案。主线负责交代行动目标，支线对话能补充人物动机，场景里的文字则给愿意探索的玩家留下线索。</p>
+      <p>横版动作游戏里，玩家会频繁在观察环境和操作角色之间切换。对我来说，安排一段文字出现的位置，和写出这段文字同样重要。</p>
+
+      <!-- 修改战斗规则的说明。表中为设计时可检查的问题。 -->
+      <h2>二、把战斗动作写成可执行的规则</h2>
+      <p>我设计了战斗与关卡框架，在策划文档中定义攻击连招、闪避机制和 BOSS 技能。下面用三个问题说明这类文档需要交代什么。</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>动作</th><th>程序需要的条件</th><th>玩家关心的反馈</th></tr></thead>
+          <tbody>
+            <tr><td>攻击连招</td><td>什么时候允许接下一段攻击？</td><td>这次输入有没有被接收？</td></tr>
+            <tr><td>闪避</td><td>哪些动作状态允许转入闪避？</td><td>能否及时避开眼前的攻击？</td></tr>
+            <tr><td>BOSS 技能</td><td>技能何时触发、命中和结束？</td><td>能否读懂前摇、选好躲避时机？</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>三、与程序、美术一起调试</h2>
+      <p>我和程序、美术一起调整关卡数值、怪物 AI 与战斗手感。以闪避为例，敌人开始抬手、攻击判定生效、角色脱离危险范围，这三个时刻共同决定了玩家能不能做出反应。把它们放在一起看，才方便讨论应该调整哪一处。</p>
+      <h2 id="video">作品视频</h2>
+      <!-- 修改《归墟起源》视频。将下方 href 改为新的 B 站视频网址，img 的 src 改为对应封面。 -->
+      <figure class="project-video">
+        <div class="movie-head">
+          <span>Demo Video / Bilibili</span>
+          <a href="https://www.bilibili.com/video/BV1KJT2zrEBE/" target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a>
+        </div>
+        <div class="screen">
+          <button class="poster" type="button" aria-label="播放《归墟起源》实机演示">
+            <strong aria-hidden="true">归墟起源</strong>
+            <img referrerpolicy="no-referrer" src="https://i1.hdslb.com/bfs/archive/817e1a9678e556e7c93283d26a7d44312266aff0.jpg" alt="" loading="lazy">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figcaption><span>《归墟起源》 · 实机演示</span><span>像素横版动作游戏</span></figcaption>
+      </figure>
+      <div class="end"><a href="#/home/projects">← 全部作品</a><a href="#/lab_report">Earth Defense→</a></div>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/contact">联系我 ↗</a>
+      </div>
+    </footer>
+  </template>
+
+  <!-- 页面开始　游戏经历　#/sts2 -->
+  <template data-page="sts2" data-style="doc sts2"
+       data-title="游戏经历 · 李思霖" data-description="李思霖的游戏经历，按 11 个类型筛选游玩时长、成就和段位。">
+    <a class="skip" href="#/sts2/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<b>.</b></a>
+        <nav aria-label="主导航">
+          <a href="#/home">← 首页</a>
+          <a href="#/home/projects">项目作品</a>
+          <a href="#/internship">实习经历</a>
+          <a class="outline" href="#/resume">简历 ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="paper">
+      <p class="code">PLAYER PROFILE / 游戏经历</p>
+      <h1>我玩过的游戏</h1>
+      <p class="lead">从战术射击到策略卡牌</p>
+      <p>《三角洲行动》和 APEX 各陪我度过了上千小时。在动作游戏里，我拿到了《只狼》和《黑暗之魂3》的全成就。卡牌和自走棋，我在酒馆战棋打上了万分。</p>
+      <!-- 筛选按钮由 assets/site.js 读取下方 h2 自动生成，无需手动加按钮。 -->
+      <div id="filters" role="group" aria-label="按游戏类型筛选"></div>
+      <!-- 修改游戏名称和时长。添加分类时，复制整个 section，修改标题和段落。 -->
+      <div class="games">
+        <section>
+          <h2>动作冒险</h2>
+          <p>塞尔达传说 200小时、GTA 5 100小时、MHW、森林之子、荒野大镖客、幻兽帕鲁、神秘海域、古墓丽影。</p>
+        </section>
+        <section>
+          <h2>RPG</h2>
+          <p>碧蓝幻想Relink 300小时、黑暗之魂3 全成就、博德之门3 100小时、艾尔登法环 100小时、刺客信条、巫师3、火焰之纹章、最终幻想15。</p>
+        </section>
+        <section>
+          <h2>动作游戏</h2>
+          <p>黑神话：悟空 50小时、只狼 100小时全成就、装甲核心6 40 小时。</p>
+        </section>
+        <section>
+          <h2>二次元与卡牌</h2>
+          <p>明日方舟 开服玩家，终末地 开服玩家，地图和蚀刻章全收集。FGO 登录2500日，碧蓝航线 收集率 70%，原神 55级，公主连结 国服开服玩家、尘白禁区、异环、星穹铁道、少			前。</p>
+        </section>
+        <section>
+          <h2>FPS</h2>
+          <p>三角洲行动 1100小时、暗区突围 200小时、彩虹六号 500小时、APEX 1000小时并达到大师段位、战地系列 1000小时以上、守望先锋 200小时、瓦罗兰特 100小时，使命召唤系列。</p>
+        </section>
+        <section>
+          <h2>冒险游戏</h2>
+          <p>宝可梦系列、Inside、空洞骑士。</p>
+        </section>
+        <section>
+          <h2>Roguelike</h2>
+          <p>土豆兄弟、死亡细胞、杀戮尖塔1和2、哈迪斯、元气骑士。</p>
+        </section>
+        <section>
+          <h2>多人共斗</h2>
+          <p>艾尔登法环 黑夜君临 300 小时、绝地潜兵2 。</p>
+        </section>
+        <section>
+          <h2>休闲游戏</h2>
+          <p>马里奥派对、揍击派对、图书管理员。</p>
+        </section>
+        <section>
+          <h2>策略卡牌</h2>
+          <p>炉石传说、影之诗。</p>
+        </section>
+        <section>
+          <h2>自走棋</h2>
+          <p>酒馆战棋达到万分，影之幻境测试版玩家，云顶之弈。</p>
+        </section>
+      </div>
+      <div class="end"><a href="#/home/projects">← 全部作品</a><a href="#/resume">查看完整简历 →</a></div>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/contact">联系我 ↗</a>
+      </div>
+    </footer>
+  </template>
+
+  <!-- 页面开始　Earth Defense　#/lab_report -->
+  <template data-page="lab_report" data-style="doc lab_report"
+       data-title="Earth Defense · 李思霖" data-description="4 人团队用 48 小时完成的飞船防御游戏，获 2023 AI 游戏巡回季 GameJam 成都站一等奖。">
+    <a class="skip" href="#/lab_report/main">跳到正文</a>
+    <!-- 本页导航。修改站内链接时，请保留 #/ 开头的地址。 -->
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="#/home/home"><img src="assets/ship.svg" alt="" width="30" height="30">李思霖<b>.</b></a>
+        <nav aria-label="主导航">
+          <a href="#/home">← 首页</a>
+          <a href="#/home/projects">项目作品</a>
+          <a href="#/internship">实习经历</a>
+          <a class="outline" href="#/resume">简历 ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="paper">
+      <!-- 修改项目简介、职责与获奖情况。 -->
+      <p class="code">GAME JAM / 2023 · CHENGDU</p>
+      <h1>Earth Defense</h1>
+      <p class="lead">2D 飞船防御游戏 · 系统策划与核心开发</p>
+      <p>玩家通过控制飞船速度和护盾来拦截陨石，保护地球。我带领 4 人团队用 Unity 2D 在 48 小时内从玩法原型做到可试玩的 Demo，获得 <strong>2023 AI 游戏巡回季 GameJam 成都站一等奖</strong>。</p>
+      <h2>一、48 小时里的分工</h2>
+      <p>我统筹团队分工和开发排期，同时负责核心玩法设计和逻辑编码。这个原型最先要回答的问题是，面对一颗来袭的陨石，玩家是否知道应该把飞船移动到哪里，以及自己有没有成功挡住它。</p>
+
+      <!-- 修改玩法说明。表格列出各项机制的实现和体验问题。 -->
+      <h2>二、不规则运动与护盾防御</h2>
+      <p>我编写了陨石不规则运动和飞船护盾的逻辑。陨石的运动方式决定玩家如何预判拦截位置，飞船速度决定玩家能否及时赶到。两者一起调整，才能看出玩家还有多少反应时间。</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>机制</th><th>设计与实现</th><th>玩家关心的反馈</th></tr></thead>
+          <tbody>
+            <tr><td>陨石运动</td><td>生成不规则的飞行轨迹。</td><td>能否看出陨石将从哪里接近地球？</td></tr>
+            <tr><td>飞船移动</td><td>让玩家通过调节速度改变拦截位置。</td><td>发现陨石后，还有时间赶过去吗？</td></tr>
+            <tr><td>护盾防御</td><td>判断护盾是否拦住了来袭的陨石。</td><td>能否看清这次防御是否成功？</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>三、在随机性与生存压力之间调整</h2>
+      <p>我调整了陨石的生成节奏、生存难度曲线和随机生成算法，让重复游玩时的局面有变化。两局游戏即使出现同样多的陨石，也可能因为其中一局连续出现几颗，给人完全不同的紧张感。</p>
+      <h2 id="video">作品视频</h2>
+      <!-- 修改 Earth Defense 视频。将下方 href 改为新的 B 站视频网址，img 的 src 改为对应封面。 -->
+      <figure class="project-video">
+        <div class="movie-head">
+          <span>Demo Video / Bilibili</span>
+          <a href="https://www.bilibili.com/video/BV1K7SgzLEPR/" target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a>
+        </div>
+        <div class="screen">
+          <button class="poster" type="button" aria-label="播放《Earth Defense》实机演示">
+            <strong aria-hidden="true">Earth Defense</strong>
+            <img referrerpolicy="no-referrer" src="https://i2.hdslb.com/bfs/archive/22c5c68aa29b7d3be2f113333e258595534cee04.jpg" alt="" loading="lazy">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figcaption><span>《Earth Defense》 · 实机演示</span><span>2D 飞船防御游戏</span></figcaption>
+      </figure>
+      <div class="end"><a href="#/home/projects">← 全部作品</a></div>
+    </main>
+
+    <!-- 页脚年份自动更新，姓名和链接可直接改。 -->
+    <footer>
+      <div class="wrap"><span>© <span data-year>2026</span> 李思霖</span>
+        <a href="#/home/contact">联系我 ↗</a>
+      </div>
+    </footer>
+  </template>
+
+  <!-- 所有页面共用这一层转场遮罩，颜色和升降速度在 assets/site.css 末尾。 -->
+  <div class="wipe" aria-hidden="true"></div>
+</body>
+</html>
